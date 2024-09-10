@@ -1,1 +1,0 @@
-Han and Hatim's diaries in which they talk about their working process and state of mind while working on their thesis.
