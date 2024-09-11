@@ -1,6 +1,6 @@
 ### 12/09/2024 - first entry
 
-After seeing [discone](https://withpondlife.itch.io/discone)'s wiki last year where the authors wrote diary entries pertaining but not just to the game's development, I felt inspired to do something similar (this is also a bit adjacent to my Game of Theseus). I spoke to Han, my work partner, about it and he seemed enthusiastic about it, so it seems that we are now also doing it as we undertake our own thesis journey. Exciting.
+After seeing [_discone_](https://withpondlife.itch.io/discone)'s wiki last year where the authors wrote diary entries pertaining but not just to the game's development, I felt inspired to do something similar (this is also a bit adjacent to my [_Game of Theseus_](https://hatimb00.itch.io/the-game-of-theseus)). I spoke to Han, my work partner, about it and he seemed enthusiastic about it, so it seems that we are now also doing it as we undertake our own thesis journey. Exciting.
 
 Why did I want to do this? I often find it very rewarding to learn about my favorite artists' creative process and personal lives and I would like to offer something similar to anyone who might come across our game. I appreciate the transparency of it. I also experience a sort of exhibitionist pleasure in putting my personal thoughts online for anyone to read. I've spoken a bit more about this on my secret thoughts page on [my website](https://hatimbenhsain.github.io/).
  
