@@ -2,7 +2,7 @@
 
 Testing testing testing
 
-### 9/12/2024 - Thesis Begins
+### 9/12/2024 - Rant about thesis and swimming
 
 Dear Diary:
 
