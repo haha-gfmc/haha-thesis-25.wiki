@@ -1,3 +1,9 @@
+### 17/09/2024 - thoughts about swimming
+
+Over the past week, Han and I played a few different swimming games. Here's the result of our research:
+![image](https://github.com/user-attachments/assets/73c91f64-01a3-44b1-98e0-cab66c814e47)
+
+
 ### 10/09/2024 - going into thesis
 
 After seeing [_discone_](https://withpondlife.itch.io/discone)'s wiki last year where the authors wrote diary entries pertaining but not just to the game's development, I felt inspired to do something similar (this is also a bit adjacent to my [_Game of Theseus_](https://hatimb00.itch.io/the-game-of-theseus)). I spoke to my partner, [Han](https://github.com/hatimbenhsain/haha-thesis-25/wiki/Han-Diary), about it and he seemed enthusiastic about it, so it seems that we are now also doing it as we undertake our own thesis journey. Exciting.
