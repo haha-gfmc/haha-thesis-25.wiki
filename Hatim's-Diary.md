@@ -1,8 +1,16 @@
 ### 17/09/2024 - thoughts about swimming
 
 Over the past week, Han and I played a few different swimming games. Here's the result of our research:
+
 ![image](https://github.com/user-attachments/assets/73c91f64-01a3-44b1-98e0-cab66c814e47)
 
+Some other games that we looked into but didn't make it to the board include: Tomb Raider Underworld, Metal Gear Solid 2, Donkey Kong Country, Ecco: Defender of the Future, Majora's Mask (the 3DS version), and more. My personal favorites to play were Ecco, b.l.u.e, and Majora's Mask. The controls in b.l.u.e. felt both fairly simple and intuitive, but also complex and different enough from regular ground movement that it felt underwater-y, but also somewhat boring in terms of resistance (or lack of) and tactile-ness. Ecco felt extremely dynamic and uninhibited in an exciting Sonic The Hedgehog-ish direction (but different from Sonic water levels, which suck), but also a bit stilted and limited. The swimming in Majora's Mask isn't as well-developed as either of these two, but the boosting feels very fun, like a well-made 3D adaptation of the Ecco boost (which looked very boring in the Ecco 3D gameplay footage we watched). 
+
+It surprised me a how many of these games actually felt well-realized and fun to play, especially since I was going into this with the assumption of "swimming in games is never good". This felt a bit discouraging. I started to think that maybe a better more nuanced statement would be "swimming levels in games are almost never good; but some swimming games are good. they are just few and far between" (I was a bit surprised though by how fun swimming actually felt in _Super Mario 64_ (way more than I remembered)... but mostly just in terms of roaming feel, as my fun stopped once I tried to reach any object underwater which was extremely tedious). I guess another conclusion that seems clearer now is that swimming in games can feel good, but they tend to hit similar themes/gameplay elements: either a sort of very cozy exploration toy, horror, or action). The other thing is that even if certain games impressed me, it was still difficult for me to imagine spending more than maybe an hour playing it (but then again, I also don't want to spend more than around that amount of time in water in real life...) as it would tend to get too close to either side of the "fluid but boring" vs. "tactile but painful" spectrum. Our game might land somewhere in-between, but I'm also not sure exactly where or how. I hope this becomes clearer as we just get into prototype-making and experimenting this week. 
+
+I'm realizing that the previous paragraph is somewhat messy and probably hard to read and get a clear picture of my ideas. I got the urge to try to rewrite it but I think it would be better to leave it as is for the sake of not making this part of my process (diary-writing) overly tedious and keep it honest.
+
+Another thing that Han and I did today was talk about our experiences with sex and thoughts about it. I've had some ideas germinate in my head about the relationship between swimming/water and sex, and what I want our game to say about it. I'll try to share some of them in my next entry once they have properly cultivated.
 
 ### 10/09/2024 - going into thesis
 
