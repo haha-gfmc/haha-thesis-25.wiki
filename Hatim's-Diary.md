@@ -1,4 +1,4 @@
-### 17/09/2024 - thoughts about swimming
+### 17/09/2024 - thoughts about swimming games
 
 Over the past week, Han and I played a few different swimming games. Here's the result of our research:
 
