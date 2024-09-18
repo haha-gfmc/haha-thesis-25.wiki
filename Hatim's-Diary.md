@@ -10,7 +10,7 @@ It surprised me a how many of these games actually felt well-realized and fun to
 
 I'm realizing that the previous paragraph is somewhat messy and probably hard to read and get a clear picture of my ideas. I got the urge to try to rewrite it but I think it would be better to leave it as is for the sake of not making this part of my process (diary-writing) overly tedious and keep it honest.
 
-Another thing that Han and I did today was talk about our experiences with sex and thoughts about it. I've had some ideas germinate in my head about the relationship between swimming/water and sex, and what I want our game to say about it. I'll try to share some of them in my next entry once they have properly cultivated.
+Another thing that Han and I did today was talk about our experiences with sex and thoughts about it. I've had some ideas germinate in my head about the relationship between swimming/water and sex, and what I want our game to say about it. I'll try to share some of them in my next entry once they have cultivated some more.
 
 ### 10/09/2024 - going into thesis
 
