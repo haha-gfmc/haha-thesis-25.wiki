@@ -14,6 +14,14 @@ Right now the swimmer sprite is a placeholder but I really really really want us
 
 I'm currently struggling trying to deal with the physics/collisions going on with my swimmer. The Unity character controller is starting to give me issues as I realized that it never rotates/it always stays aligned with world-up. Given that and also rebounds from collisions feeling very exaggerated and out of control I've started to transition to a rigid body system, though I've also been thinking of making my own pseudo physics system (might ask the [_discone_](https://withpondlife.itch.io/discone) folks and/or Antonio for help). 
 
+What else is going on? I've started to think about what might be out there in the water for players to interact with (algae, ring boosters, coral, etc.). I've also been thinking a lot about what our story might be like and the themes and I feel excited to flesh it out. More on this in the future.
+
+Oh, and also made these sketches trying to get a feel for our main character:
+
+![image](https://github.com/user-attachments/assets/dbdebc3a-f860-4eeb-9572-ebdf38906c3f)
+
+I personally like number 2 from the left the most, but people have been reacting more positively to number 4, so we might go with that design. I'll make some sketch variations of both. We'll probably use the other ones for NPCs, though right now number 2 feels too main character to be in the world which makes me more inclined to have him be the protagonist (especially with the mask/evolution theme we have going on), but I should probably listen to what other people have to say.
+
 ### 17/09/2024 - thoughts about swimming games
 
 Over the past week, Han and I played a few different swimming games. Here's the result of our research:
