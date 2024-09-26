@@ -22,6 +22,8 @@ Oh, and also made these sketches trying to get a feel for our main character:
 
 I personally like number 2 from the left the most, but people have been reacting more positively to number 4, so we might go with that design. I'll make some sketch variations of both. We'll probably use the other ones for NPCs, though right now number 2 feels too main character to be in the world which makes me more inclined to have him be the protagonist (especially with the mask/evolution theme we have going on), but I should probably listen to what other people have to say.
 
+This update was very long and took a while to write. I wonder if in the future this should become more pure diary than devlog. We'll see.
+
 ### 17/09/2024 - thoughts about swimming games
 
 Over the past week, Han and I played a few different swimming games. Here's the result of our research:
