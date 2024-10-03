@@ -2,7 +2,7 @@
                             oo                            
                   __________||                             
            __,..="^  . , "  , \                          
-_ _ _ _ _ <.__________________/
+<.__________________/
 
 ### 26/09/2024 - thoughts about sex and the connection of sex and games
 
