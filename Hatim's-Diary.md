@@ -14,7 +14,7 @@ i made more sketches for our main character. i struggled a lot with drawing thei
 
 ![image](https://github.com/user-attachments/assets/5d44f532-a952-42cc-a94f-672d264753e4)
 
-today han and i drew up what we want to have achieved by the end of this semester. it suddenly feels like a lot especially when thinking about how we're already almost done with week 5. more and more i feel like there's so many things i want to do and work on and i feel time slipping away from me. i hung out with two different friends on evenings this week and both times i had the urge to cancel and go home to work on thesis or prototype studio. it feels unfair that there's so many things i want to do and so little time and resources to do it. yet i prevail!!!!
+today han and i drew up what we want to have achieved by the end of this semester. besides establishing the overall story/art/writing/music direction we also want to make a few more sex game prototypes, polish the ones we have so far, and introduce a dialogue system. it suddenly feels like a lot especially when thinking about how we're already almost done with week 5. more and more i feel like there's so many things i want to do and work on and i feel time slipping away from me. i hung out with two different friends on evenings this week and both times i had the urge to cancel and go home to work on thesis or prototype studio. it feels unfair that there's so many things i want to do and so little time and resources to do it. yet i prevail!!!!
 
 i don't want to get to the stage where i stop seeing people and making plans to always be working on stuff. it's very depressing. actually not really? i think it becomes really intoxicating to get to that point of the semester. but it doesn't seem like the healthy thing to do.
 
