@@ -6,6 +6,13 @@ hello
            __,..="^  . , "  , \
 _ _ _ _ _ <.__________________/
 ```
+i feel stuck in a hell where the walls are made of faulty collision code and my tormentors are different people playing my swimming prototype and giving me very varied feedback and the fire is made of unity loading excruciatingly slowly on my thinkpad and the ground is made of all the different variables that i could change and the trials are not knowing which ones to change and this metaphor is running out of steam.
+
+things are actually not that bad i think i just had to vent a little bit i think people mostly like the prototype? i just added a new animation for "swimming forward slowly" which i think makes the difference between making the big initial stride and the coasting through more noticeable. it seems right to try to add more things to make that part feel more "juicy" and "feedbacky" but i'm not sure what that thing is. people have suggested bubbles but i don't think it would make very much sense to have bubbles in that context since the characters don't breathe and are very far from the surface. maybe a trail? could look weird with 2D sprites tho. a small screen shake? maybe they shed part of their body?
+
+i made more sketches for our main character. i struggled a lot with drawing their face from the front and giving it that distinctive half-moon shape but i think i was kind of getting it towards the end (the last two i made are the last on the right).
+
+![image](https://github.com/user-attachments/assets/5d44f532-a952-42cc-a94f-672d264753e4)
 
 ### 26/09/2024 - thoughts about sex and the connection of sex and games
 
