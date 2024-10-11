@@ -7,6 +7,9 @@ without looking at my notes, i think overall the big changes i want to do to the
 3. having more/different swimming animations maybe depending on which buttons are pressed or speed
 4. being able to roll around if camera points all the way down or up
 5. trying sound out
+6. kicking wall
+
+i do think overall tho that people were getting the rhythm mechanic more though i think it could still be communicated better given that still no one could really reach my top speed. which maybe is ok maybe it just takes time to learn it. i'm starting to think how we can teach all this to people in the game. i guess i could still mess with camera stuff more though, maybe increase the panini or fisheye effect when striding forward. idk why i'm still struggling so much with adding particles to it. it just seems like it would look bad no matter how i approach it. i also had the idea of maybe me and han swapping prototypes for a week or two and seeing what happens.
 
 ### 03/10/2024 - slug                            
 hello
