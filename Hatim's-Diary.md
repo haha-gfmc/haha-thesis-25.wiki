@@ -1,3 +1,10 @@
+### 12/10/2024 - thesis playtest
+this is kind of a part 2 of the previous update but it felt more right to have it separate it's now 3 am and i think as a way of coping with my unstable feelings about thesis i worked for a while on trails and i think i feel better now because before trails annoyed me a lot and i couldn't get it to look right but now i feel i am the master of trails and everything will be ok.
+
+![image](https://github.com/user-attachments/assets/65c3089d-1b1a-4f16-8a20-6b017626a9fe)
+
+it's too bad they always look bad in still images
+
 ### 11/10/2024 - thesis playtest
 we had those today. spyri, oyku, antonio, eric, lawra, mut, ethan, nichole and some other people that i didn't put in my notes played our game. it was a very overwhelming experience because people kept telling us very different things and suggesting different paths and a lot of those things sounded very interesting but also hard to do and some of these things sounded less good to me but also kept coming up.  i felt very drained by the end of class. i'm thinking back about what winnie told us a few days ago, that we shouldn't rly be playtesting our game at this point and that we should just have our head down deep in the sand. i think i kind of disagree because i do feel like there was a lot of things said today that i'm glad were said now rather than later when things might feel more solidified and less fluid but i also understand why she said it because it feels also very confusing and i was really looking forward to taking a break from working on these two prototypes and working on some new ones but now i feel like we have to continue working on these but maybe that's not the right move at all i dunno.
 
@@ -19,6 +26,7 @@ the sex appendage looks a lot like a penis and we want it to look less so. there
 4. we're going for a vision/representation of sex that isn't about penises or vaginas or nipples assholes or any specific organ for that matter but about the act and the rituality and the feelings themselves
 
 but i dunno. han might feel differently i guess we haven't spoken much after class since we both were feeling pretty drained. uuuuuuuuh yeah
+
 ### 03/10/2024 - slug                            
 hello
 ```
