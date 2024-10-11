@@ -1,3 +1,13 @@
+### 11/10/2024 - thesis playtest
+we had those today. spyri, oyku, antonio, eric, lawra, mut, ethan, and some other people that i didn't put in my notes played our game. it was a very overwhelming experience because people kept telling us very different things and suggesting different paths and a lot of those things sounded very interesting but also hard to do and some of these things sounded less good to me but also kept coming up.  i felt very drained by the end of class. i'm thinking back about what winnie told us a few days ago, that we shouldn't rly be playtesting our game at this point and that we should just have our head down deep in the sand. i think i kind of disagree because i do feel like there was a lot of things said today that i'm glad were said now rather than later when things might feel more solidified and less fluid but i also understand why she said it because it feels also very confusing and i was really looking forward to taking a break from working on these two prototypes and working on some new ones but now i feel like we have to continue working on these but maybe that's not the right move at all i dunno.
+
+without looking at my notes, i think overall the big changes i want to do to the swimming (or am at least curious about):
+1. think more about the design & scale of the space where the prototype takes place. swimming far and fast feels fun so space should also be big.
+2. have particles floating around for feeling movement and also cool atmosphere.
+3. having more/different swimming animations maybe depending on which buttons are pressed or speed
+4. being able to roll around if camera points all the way down or up
+5. trying sound out
+
 ### 03/10/2024 - slug                            
 hello
 ```
