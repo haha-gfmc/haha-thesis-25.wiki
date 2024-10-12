@@ -81,4 +81,6 @@ I was very upset the day we finished playtesting. I was thinking about changing 
 
 Now, thinking about it more, I think I feel less upset and angry. I think it is already a fact that our culture treats long soft bodies as a totem of penises. Yes, it is depressing but also there is really not much we can do about it. I mean, dudes will wield anything in front of their pelvises as long as it is long. So I think about it in a more challenge-accepted mentality, where we are SOOOO making this long soft body having sex. And we are SOOOO making you think this is not a penis. I think it is very rebellious and liberating. And it may, one day, empower me to think more positively about my body.
 
-I guess I am just feeling the similar sense of insecurity about my prototype as that I have about my body. So in a way, I think I am being vulnerable and sincere when making video games now. That is a big step up!!! 
+I guess I am just feeling a similar sense of insecurity about my prototype as that I have about my body. So in a way, I think I am being vulnerable and sincere when making video games now. That is a big step up!!! 
+
+I wish one day we can all hug our love like slugs.
