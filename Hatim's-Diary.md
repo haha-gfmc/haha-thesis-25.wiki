@@ -1,3 +1,18 @@
+### 24/10/2024
+
+![image](https://github.com/user-attachments/assets/dcf89847-aeba-45d2-be76-0429fb7dad07)
+
+the singing area looks like this now.
+
+![image](https://github.com/user-attachments/assets/174ad1eb-0ad8-42bf-a015-2363cc5da25a)
+
+i made path nodes and gizmos. i've never made gizmos before! i am now the master of the gizmos.
+
+![image](https://github.com/user-attachments/assets/1e8cebce-b21c-4c09-96ee-bd287fd9defc)
+
+i've also been experimenting with a mini-game where you pursue your sex partner while singing with them.
+
+
 ### 17/10/2024
 
 i gave a presentation today in thesis class about blurry storytelling. the slides with my notes are [over here](https://docs.google.com/presentation/d/1SbXJaU46ZtkqGyveD-ZywGkGmqK-IY4_GzHXLtd9RbI/edit?usp=sharing). i did some research for this and read a few chapters from this book of essays called beasts of the deep which gave me some inspiration but tbh the presentation ended up being more a synthesis of some random thoughts i put together than actual major research where i learn new useful things. which is okay? i enjoyed giving the presentation and i think people felt engaged.
