@@ -1,4 +1,4 @@
-### 24/10/2024
+### 24/10/2024 - 
 
 ![image](https://github.com/user-attachments/assets/dcf89847-aeba-45d2-be76-0429fb7dad07)
 
@@ -12,6 +12,7 @@ i made path nodes and gizmos. i've never made gizmos before! i am now the master
 
 i've also been experimenting with a mini-game where you pursue your sex partner while singing with them.
 
+can't think of much to write about right now. i feel myself running out of steam and i have this 3-week theater class starting tomorrow night that i'm afraid will take a lot of time away. after seeing that one of my classmates is using our thesis diaries for research and other reasons i decided that i've been sharing a bit too much here, so i moved some of my feelings to a different secret place. my mom told me though after watching my [wordhack talk](https://youtu.be/msAaymmVK-4?si=LTrh6pM3jrgGj6SH) probably that i should refrain from sharing so much about my life online (this is unrelated to why i'm choosing to share less here) and i am a rebellious son so i will continue to be as honest and real as possible. just maybe certain things don't need to be here.
 
 ### 17/10/2024
 
