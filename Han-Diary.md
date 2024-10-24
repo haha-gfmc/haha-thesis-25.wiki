@@ -84,3 +84,31 @@ Now, thinking about it more, I think I feel less upset and angry. I think it is 
 I guess I am just feeling a similar sense of insecurity about my prototype as that I have about my body. So I think I am being vulnerable and sincere when making video games now. I used to touch on topics that were sensitive to me in a more comedic manner. At least to me as an artist, that is a big step towards what I want to do.
 
 I wish one day we can all hug our love like slugs.
+
+### 10/24/2024 - Thougts and new prototypes!!!!
+
+I did not mean it but I realized I skipped a diary entry for last week earlier this week. So this one will be covering what happened in the past 2 weeks. Writing the diary helped me understand my feelings for the thesis. I was denying how upset I was towards the miscommunications in the playtest, and I am glad I put all of them into words. And I am glad we stuck with our plans. And it is really nice seeing people talking with me about the project after reading my previous entry. So thank you so much if we talked!!
+
+Back to the project, me and Hatim agreed that we both wanted to take a break from the things we had worked on so I did a few quick edits to the spring controller and left it alone for a week or so. Instead, I am working on the environment proof of concept and 2 new smaller sex prototypes. For the environment, we were talking about having caves as our main terrain because we need something to block the character from going endlessly everywhere. And I am also generally obsessed with enclosed underwater environments. I am a big fan of aquariums because they are fun to traverse around, nearly underwater, and enclosed. So similarly caves are awesome. And I found a really reliable workflow in Blender to make and edit quick caves. 
+![image](https://github.com/user-attachments/assets/7f1bac50-e2e4-4d80-b33d-953b31c7e6f3)
+![image](https://github.com/user-attachments/assets/67612286-fa09-4b71-806b-a08a686f936e)
+![image](https://github.com/user-attachments/assets/da034b57-348a-4842-9fbc-e2c3e95a8138)
+
+With a few modifiers, it is really easy to generate organic cave shapes with simple polygons. And the fog underwater allows us to not care about the details that much for the cave walls. And I also played around with corals with emissive materials as a roadmark for tunnel entries. 
+![image](https://github.com/user-attachments/assets/99f10753-4769-4b3e-af41-2342c58ad551)
+
+Overall I am pretty happy with the environment test. Very easy and expandable. Making the whole cave thing in Blender took me less than one hour.
+
+On the other hand, we have the 2 new prototypes. Again, I am thinking about Robert Yang's 5 stages of making a sex game. So right off I am thinking about making a prototype for aftercaring. In my opinion, this is the part of sex that people care the least about, yet they are so important. I think it is very important to keep the intimacy going after sex. So I made this prototype about touching, cuddling, and pillowtalks.
+
+The idea of this prototype is that the player is rubbing their hands (it could be different body parts for different sex scenes maybe) against the other character's body. And the rubbing action will keep the dialogue going. When there are dialogue options, the player might rub different parts of the body to pick from dialogue options. Like rubbing hands for a response, and back for another one.
+![Screenshot 2024-10-24 171539](https://github.com/user-attachments/assets/a55768c3-5c33-4f9a-ace8-594fea710e0f)
+
+This prototype still needs a bit of work because making the hand joint rotate correctly is very tricky. It brings me back to the day of making 3D character rigs in Maya. Not fun at all but still very nostalgic. Anyways, I am happy with the concept, and it got pretty good feedback from other people. So I think I am going to keep fine-tuning it until it works for this weekend.
+
+The other prototype is sort of a sequel to the spring character prototype. To further develop the idea of entangling. 
+![image](https://github.com/user-attachments/assets/d11f6e86-46d2-49d0-857e-eb7b665314df)
+
+It will be the climax of the sex scene, where both characters are entangled and connected deeply with each other. At this point, the player can control both the characters and make the final twists. This one also needs a little bit more work, because I also want the base (the part where 2 characters are entangled) to move along when you move the characters. I tried physics simulation but Unity and the plugins are not happy when I simulate physics on top of an object which is also simulating physics. So I might look into procedural animations instead. 
+
+In summary, very solid progress I would say. Looking forward to what they end up becoming!
