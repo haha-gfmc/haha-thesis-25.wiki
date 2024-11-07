@@ -117,4 +117,8 @@ In summary, very solid progress I would say. Looking forward to what they end up
 
 Hi Diary!!!!
 
-Just to start 
+Just to start with I'm pretty freaked out when I notice ppl are using diary entries here as work materials. I don't know how to react, but this makes me less comfortable sharing personal stuff here lol. But we have a bunch of breakthroughs this week since we are doing our proof of concept build. And I am really glad the mechanics and features of our core gameplay are working. 
+
+So in summary, a lot of gameplay progress. And we have a proof of concept build. It feels very good to have a number on the side to show the core mechanic working. But we don't want the number to dictate everything too. They are just there so that we can have numeric outputs of the process. And I am quite excited about how the game will turn out in the following weeks! 
+
+
