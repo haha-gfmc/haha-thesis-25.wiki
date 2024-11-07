@@ -112,3 +112,9 @@ The other prototype is sort of a sequel to the spring character prototype. To fu
 It will be the climax of the sex scene, where both characters are entangled and connected deeply with each other. At this point, the player can control both the characters and make the final twists. This one also needs a little bit more work, because I also want the base (the part where 2 characters are entangled) to move along when you move the characters. I tried physics simulation but Unity and the plugins are not happy when I simulate physics on top of an object which is also simulating physics. So I might look into procedural animations instead. 
 
 In summary, very solid progress I would say. Looking forward to what they end up becoming!
+
+### 11/7/2024 - More updates 
+
+Hi Diary!!!!
+
+Just to start 
