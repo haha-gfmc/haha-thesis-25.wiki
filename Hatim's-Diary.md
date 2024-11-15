@@ -12,6 +12,8 @@ wow! you can upload videos here. i wasn't sure if i could. cool.
 
 today during class one of our professors said that our feedback for the semester + progress status was sent to our email and to "take some time to read it while we set up for presentation". our feedback was okay though i don't feel like i learnt anything new from it but it felt like a very weird moment i guess on behalf of my classmates because idk just kind of a weird vibe having them read it when some of them got orange/red lights and just continuing with class normally which also kind of ruined the vibe for the presentators i think it would've made a lot more sense to send it like 24 hours before and let people digest it instead of creating this very awkward moment for everyone. 
 
+i felt a little bit buried under the work that needs to be done and i had to force myself to do the work on the sex AI stuff but now that i got it working i think i feel more at ease which is good. there's feedback we got about making the swimming easier/more satisfying which i'm kind of ignoring right now because there's other things to be done but maybe also because it's not what i want to hear.
+
 ### 09/11/2024 - things
 
 progress update: there is now dialogue in our game. we're using ink for it. i added a bunch of functionalities such as different text speeds, pauses inline pauses, and ambient dialogue that progresses automatically. when you sing near a character and harmonize, dialogue starts. i polished the look of the singing aura thing. we did our gateway presentation and i think it went well.
