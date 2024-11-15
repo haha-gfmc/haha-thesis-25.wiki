@@ -6,6 +6,11 @@ i also finished for now working on the protagonist overworld sprite animations a
 
 https://github.com/user-attachments/assets/f7b4924c-20ee-4897-9f78-2ccb89677d7c
 
+https://github.com/user-attachments/assets/94400825-0dea-4b51-9da4-45e473b57edb
+
+wow! you can upload videos here. i wasn't sure if i could. cool.
+
+
 
 ### 09/11/2024 - things
 
