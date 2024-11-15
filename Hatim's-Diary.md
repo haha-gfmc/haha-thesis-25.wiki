@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/94400825-0dea-4b51-9da4-45e473b57edb
 
 wow! you can upload videos here. i wasn't sure if i could. cool.
 
-
+today during class one of our professors said that our feedback for the semester + progress status was sent to our email and to "take some time to read it while we set up for presentation". our feedback was okay though i don't feel like i learnt anything new from it but it felt like a very weird moment i guess on behalf of my classmates because idk just kind of a weird vibe having them read it when some of them got orange/red lights and just continuing with class normally which also kind of ruined the vibe for the presentators i think it would've made a lot more sense to send it like 24 hours before and let people digest it instead of creating this very awkward moment for everyone. 
 
 ### 09/11/2024 - things
 
