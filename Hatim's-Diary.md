@@ -1,3 +1,12 @@
+### 14/11/2024 - sex AI
+
+i spent a while working on an AI for the sex partner. it works now. yay! the values are all messed up and it needs a lot of design and tuning but the logic is there. basically there are a bunch of different states it goes through (follow player, run from player, wander, etc.) and depending on several meters (distance between sex organ heads, entanglement value, speed of player head) it changes to certain states or changes in intensity according to a flowchart i drew on some paper.
+
+i also finished for now working on the protagonist overworld sprite animations and i put them in, and i think they look pretty good so i'm happy.
+
+https://github.com/user-attachments/assets/f7b4924c-20ee-4897-9f78-2ccb89677d7c
+
+
 ### 09/11/2024 - things
 
 progress update: there is now dialogue in our game. we're using ink for it. i added a bunch of functionalities such as different text speeds, pauses inline pauses, and ambient dialogue that progresses automatically. when you sing near a character and harmonize, dialogue starts. i polished the look of the singing aura thing. we did our gateway presentation and i think it went well.
