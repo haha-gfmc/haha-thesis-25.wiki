@@ -1,3 +1,15 @@
+### 12/02/2024 - crunch
+
+woah haven't posted in a while! now i am posting
+
+things that are new are that we made a macro for chapter 1 (drafted chapter 2 story), i drew a bunch of NPCs including the first sex partner, dialogue bubbles, wrote dialogue for chapter 1, added swimming sounds, made a new npc singing style where they respond to what you're singing, and i just started working on tutorializing. we're trying to have a mostly complete version of chapter 1 (out of 3 minus intro and end) for winter showcase. we also got ourselves an external advisor.
+
+content-wise we've introduced "coralnet" which appear in libraries and are things that the swimmers use to exchange thoughts anonymously, kind of like a early/pre-internet bulletin board, very much inspired by the internet as depicted in _birds of maine_. it's sort of the first thing you encounter in the world for a few reasons -- to depict a kind of depressed & withdrawn protagonist that spends most of their time in the library, & to tutorialize harmonizing/initiating dialogue in a way that'd be less complex than with an NPC. i also want to depict a certain intimate/anything-goes vibe that would introduce the player also to what people have been thinking about sex without having them directly tell the player as NPCs. i've been thinking maybe it'd be overwhelming to just give the player access to a bunch of text so early on but i think it can be controlled by making sure they don't have to spend too much time there before progressing story and also keeping them fairly concise. 
+
+i have some thoughts about the interactions with the first sex partner and how i've drawn from my experiences & ideas but maybe i'll save those for later on i've been working on my computer a lot today and i feel a little sick.
+
+recently i took this uquiz called something like "what emotions drives your art". i didn't take it very seriously ofc but then i shared it with my friends and most of them got "love" while i got "alienation" (everyone else that got another sort of sad emotion was non-white/american -- interesting). i've been thinking about that.
+
 ### 14/11/2024 - sex AI
 
 i spent a while working on an AI for the sex partner. it works now. yay! the values are all messed up and it needs a lot of design and tuning but the logic is there. basically there are a bunch of different states it goes through (follow player, run from player, wander, etc.) and depending on several meters (distance between sex organ heads, entanglement value, speed of player head) it changes to certain states or changes in intensity according to a flowchart i drew on some paper.
