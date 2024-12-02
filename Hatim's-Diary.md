@@ -10,6 +10,12 @@ i have some thoughts about the interactions with the first sex partner and how i
 
 recently i took this uquiz called something like "what emotions drives your art". i didn't take it very seriously ofc but then i shared it with my friends and most of them got "love" while i got "alienation" (everyone else that got another sort of sad emotion was non-white/american -- interesting). i've been thinking about that.
 
+
+![npcs](https://github.com/user-attachments/assets/42a62883-d83e-4cc2-9cd5-beb1a9f385f3)
+
+![image](https://github.com/user-attachments/assets/6cf6bf11-c4ec-444d-9cf7-eceec3e4723a)
+
+
 ### 14/11/2024 - sex AI
 
 i spent a while working on an AI for the sex partner. it works now. yay! the values are all messed up and it needs a lot of design and tuning but the logic is there. basically there are a bunch of different states it goes through (follow player, run from player, wander, etc.) and depending on several meters (distance between sex organ heads, entanglement value, speed of player head) it changes to certain states or changes in intensity according to a flowchart i drew on some paper.
