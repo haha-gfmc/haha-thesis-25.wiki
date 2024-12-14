@@ -16,6 +16,8 @@ things that feel encouraging/happy/surprising: people did start to get the hang 
 
 i also worry because we spoke about putting the game on steam and potentially selling it for money, but we have some ripped assets which would make that more complicated. they do look cool in the game but i'm also wondering: what does it mean for us to have them esp. when we don't really say anything about them. should we lean more into it and bring it to the Water Level in Games ideas and kind of bring it to the forefront? do we need to even say something about it? i know i said in my plundercore lecture that it's ok and valid to use them just because they're out there, but i also a more complicated question when it comes to a project of this scale... oikospiel does it but it's a game that is ABOUT all that. something to talk about with winnie & han.
 
+i'm not sure how much writing this helped because maybe i feel even more excited now but i couldn't not do it.
+
 
 ### 12/02/2024 - crunch
 
