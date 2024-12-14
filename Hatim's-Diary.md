@@ -1,3 +1,21 @@
+### 12/13/2024 - post winter showcase
+
+just came out of winter showcase afterparty and feeling energized and depressed so i wanted to put some thoughts together.
+
+first i should write some general updates about the project. we added the whole chapter 1 sequence: tutorialization, reading coralnet, meeting the teacher npc in the library then in the diner, following them to the edge, doing foreplay then main act then cuddle with them, and finally migrate. a lot of new additions that feel exciting to have.
+
+showcase was a bit strange because our game right now (with only 1 out of 3 chapters) seems to take a while to play (took a couple playtesters an hour) so we didn't have a lot of players, but it felt very intense because the ones that did play spent so long on it. i feel happy that the game grabbed them enough that they stayed for that long despite the broken parts that were rearing their head, esp. one of them who said they don't have a lot of experience with games and thus felt really lost but I was still happy to see that they got through the whole thing with almost no helping input for me -- besides actually showing them how to get past bugged points of no return.
+
+i feel a bit demoralized because collision and mesh issues have been rearing their head and causing me a lot of pain frustration for a while and they kind of came to a peak during showcase, and i feel bad that i wasn't able to work on fixing them because we had so much content to add. i also feel a massive amount of brainfog and anxiety everytime i think about them because physics stuff feels like a strange black box that i can never fully understand. but hopefully it doesn't have to be like that once i actually take the time for it. i plan to try to meet with either lee or ty & mut or bennett or somebody else to try to diagnose my problems & offer some guidance but not before i make the attempt of going back into it and trying to fix it myself which i do feel excited about to some extent. mut told me about this physics function that i was unaware of that may prove very useful. i'm also of the mind that it's ok if we just.... let the player respawn..... but i do also kind of imagine it would be annoying and frustrating to be swimming and never allowing yourself to go full speed because you're always scared of clipping out and losing some progress or skipping important parts. but it's also kind of fun to clip out and part of me wants to preserve that somehow. maybe leaning more into that for the migration scenes? i dunno.
+
+the other main issues were mostly signaling stuff -- a lot of things could be clearer or better worded (for example how i wrote ADJACENT notes instead of notes ACROSS). the world also is very empty and i feel excited about the idea of a fuller world/anxious to work on that, but i also feel that it's okay to have that be more of an organic process while we work on the project rather than completely beautifying world 1 and kind of getting lost in it, especially when i think about the writing process for random npcs and how it's hard to do a lot of them at once. i really want to add fishes and things that rustle/make noise ASAP tho, make the world more alive and interactive. i also really wanna have some music in soon. and i'd like us to get the pause screen and get that as well as maybe other misc. systems like that locked in soon, don't wanna let it fall off the wayside and have it be a problem again towards the end of spring.
+
+things that feel encouraging/happy/surprising: people did start to get the hang of swimming to the point that the teacher follow scene always felt too slow. they also got the hang of singing (a bit later than i wish tho but eventually yes). they liked the writing. the main act scene is pretty much perfect imo (aside from i guess needing sound & body models). migration scene i think looks great*.
+
+
+*: tho i'm not sure yet how to handle fall off well, do i just let them respawn? or do i force them back on track? add invisible walls? make path more windy and able to retrack? change path procedurally? just black out and move on if u stray too far? make the swimmers more noticeable/less fog? 
+
+
 ### 12/02/2024 - crunch
 
 woah haven't posted in a while! now i am posting
