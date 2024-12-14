@@ -1,6 +1,6 @@
 ### 12/13/2024 - post winter showcase
 
-just came out of winter showcase afterparty and feeling energized and depressed so i wanted to put some thoughts together.
+just came out of winter showcase afterparty and feeling energized and depressed and i'm sure it's gonna be hard to sleep so i wanted to put some thoughts together. i haven't really spoken to han afterwards & i have strong urges to message him about all this but i got some "i don't want to think about thesis/need to take a break" vibes from him & just don't wanna be annoying so i'm fighting those urges and trying to pour the thoughts into writing this down.
 
 first i should write some general updates about the project. we added the whole chapter 1 sequence: tutorialization, reading coralnet, meeting the teacher npc in the library then in the diner, following them to the edge, doing foreplay then main act then cuddle with them, and finally migrate. a lot of new additions that feel exciting to have.
 
