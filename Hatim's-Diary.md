@@ -1,3 +1,26 @@
+### 28/01/2024 - semester 2
+
+a lot has been done since last update. this includes:
++ drawing plants and adding them*, with rustling animations and sounds.
++ giving npcs more different voices
++ drawing npc swimming animations
++ adding current objects to function as roadblocks
++ adding fish that flock together & that you can bump into
++ made a song for migration
++ added a dash**!
++ faster rotation when swimming fast
++ adding 2D sprite lights in the world for better signaling
++ adjusting the following teacher scene speed and lighting
++ adding other scenery things in world 1
+
+*: right now this is the big thing giving me grief. having lots of plants (which looks great) makes the game run terribly on my computers. it runs fine on han's so i'm not suuuuper worried about it but i'd still like to find ways to better optimize it. i tried culling them with a trigger sphere but this causes big slowdowns when moving fast. so i dunno i wanna seek advice from a knowledgeable person soon.
+
+**: han suggested this and i'm glad we added it. at first i was worried it was too "video-gamey" (i use this term a lot, i really should try finding a more specific term at some point to describe what i mean by it) but i think it looks not too out-of-place right now and really improves the movement. i honestly though haven't played the game with a controller in a while so i'm not sure how intuitive it is on that, but it feels great on keyboard and i'm using it all the time. faster turning also makes moving fast more rewarding.
+
+re: polishing chapter 1 and what we're doing next. i think what we settled on now is starting to work on chapter 2, trying to cram as much work as possible in four or so weeks, and then reconvening and seeing what happens next. it looks very likely that we won't be able to work on chapter 3, but i think i've come to accept it. doing these 2 chapters feels like an ok compromise where maybe we don't tell the whole story quite yet (if ever) but still deliver a sizable chunks that i think delivers the idea of the story better -- i also feel like mechanically speaking chapter 3 doesn't have too much going on (from our planning) new that maybe it's okay to shelf it and give it more time in the future. chapter 2 however has a lot of new things and vibes that i feel excited to depict. i am feeling more and more like i wouldn't mind working on this after graduation and that's....scary.
+
+my birthday is coming up (on february 7 :) ). for the first time in a very long time i'm organizing my own birthday party (which would also be the biggest one i've ever planned, the ones i did plan before were ~3 to 7 people). this feels like a really daunting and scary task (asking people to come to my birthday party, especially those i'm not super close to feels like the most embarassing thing in the world) but i think it could be a nice learning opportunity & challenge for me. also just fun i guess.
+
 ### 12/13/2024 - post winter showcase
 
 just came out of winter showcase afterparty and feeling energized and depressed and i'm sure it's gonna be hard to sleep so i wanted to put some thoughts together. i haven't really spoken to han afterwards & i have strong urges to message him about all this but i got some "i don't want to think about thesis/need to take a break" vibes from him & just don't wanna be annoying so i'm fighting those urges and trying to pour the thoughts into writing this down.
