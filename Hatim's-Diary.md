@@ -21,7 +21,7 @@ re: polishing chapter 1 and what we're doing next. i think what we settled on no
 
 my birthday is coming up (on february 7 :) ). for the first time in a very long time i'm organizing my own birthday party (which would also be the biggest one i've ever planned, the ones i did plan before were ~3 to 7 people). this feels like a really daunting and scary task (asking people to come to my birthday party, especially those i'm not super close to feels like the most embarassing thing in the world) but i think it could be a nice learning opportunity & challenge for me. also just fun i guess.
 
-### 12/13/2024 - post winter showcase
+### 13/12/2024 - post winter showcase
 
 just came out of winter showcase afterparty and feeling energized and depressed and i'm sure it's gonna be hard to sleep so i wanted to put some thoughts together. i haven't really spoken to han afterwards & i have strong urges to message him about all this but i got some "i don't want to think about thesis/need to take a break" vibes from him & just don't wanna be annoying so i'm fighting those urges and trying to pour the thoughts into writing this down.
 
@@ -42,7 +42,7 @@ i also worry because we spoke about putting the game on steam and potentially se
 i'm not sure how much writing this helped because maybe i feel even more excited now but i couldn't not do it. when we were working on growth spurt there was a point where we were near the end and getting tired and i still really wanted to keep working on stuff but i was basically made to understand by my teammates and maybe some of it was in my head but the point was that they wouldn't like if i did keep working because they weren't willing to do the same and if i did and they didn't it would be unbalanced and weird which is understandable i guess but i hope we don't have something similar going because i really do wanna keep working on this but i also want han to be able to take a break if he wants to, but also i feel like our duo dynamic is such that it wouldn't be a problem so i think everything will be happy and good in the end.
 
 
-### 12/02/2024 - crunch
+### 02/12/2024 - crunch
 
 woah haven't posted in a while! now i am posting
 
