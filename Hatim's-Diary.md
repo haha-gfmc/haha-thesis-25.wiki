@@ -1,3 +1,22 @@
+### 16/02/2024 - lost in swimming
+
+i  want to make a swimming system that feels amazing. the more i play my game the less i like how it feels. it might be because i've made a lot of changes to try to respond to playtest feedback that maybe now i've muddied the way it felt initially. it just kind of feels like nothing. at the same time han has shrunk the map in a way that feels like what's the point of making all this swimming system if there's basically no time to really play with it. not that it's something that i was opposed to or that he did behind my back or whatever but i feel like i've built a cage for myself that is made of the level and the swimming controls. 
+
+![image](https://github.com/user-attachments/assets/056f5edc-119a-417b-a787-2d12bcedaa62)
+ideas & suggestions
+
+keep having the thought maybe the initial goal of restoring/fixing swimming games was too ambitious. or maybe i should stick back to my guns and make the game more sluggish and heavy. i went swimming on friday and i didn't learn anything. in mario 64 there's different sounds when you swim fast vs just mash the button and don't get far. 
+
+things done recently:
++ drawing chapter 2 sprites and animations
++ added dialogue multiple bubbles staying on screen
++ quick turn around if hit swim backward button
++ choosing dialogue with singing joystick
++ dded rumble to singing & harmonizing
++ main act sounds
++ worked on song for chapter 2 
++ wrote chapter 2 dialogue
+
 ### 28/01/2024 - semester 2
 
 a lot has been done since last update. this includes:
