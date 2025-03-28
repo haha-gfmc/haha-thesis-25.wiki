@@ -1,3 +1,9 @@
+### 28/03/2025 - post-gdc/beginning of the end
+
+since the last update, we've made a complete skeleton of chapter 2. it just needs some (a lot) of details. we've also started work on the intro section, which i just wrote a draft dialogue for. i'm struggling a lot with designing the ex's look, even though they're barely there. it's difficult to pin down the kind of vibe that would make sense for them. i'd like them to look sexy, distant, maybe a little cruel, maybe a little robotic like the protag. 
+
+gdc was pretty fun. i had several events that made me feel like i had a more legitimate place in the "scene" (whatever that is) and less like an intruder. i also mostly stayed away from the annoying bullshit that i don't care about. it was good i think that we didn't really try to show our thesis or anything akin during it which i think would've been unnecessarily stressful with no potential to yield anything very useful, and it felt nice to remember that i've got a lot of things going on beside it. it was a nice break. i think i also feel a bit more confident about taking on the rest. maybe i just haven't fully adjusted back into thesis mode but right now it feels to me like this doesn't have to be how i prove i'm good to everyone in the world and that if it flops (whatever that means) things will be okay anyway. but i also wanna keep working on it and make it good.
+
 ### 16/02/2025 - lost in swimming
 
 i  want to make a swimming system that feels amazing. the more i play my game the less i like how it feels. it might be because i've made a lot of changes to try to respond to playtest feedback that maybe now i've muddied the way it felt initially. it just kind of feels like nothing. at the same time han has shrunk the map in a way that feels like what's the point of making all this swimming system if there's basically no time to really play with it. not that it's something that i was opposed to or that he did behind my back or whatever but i feel like i've built a cage for myself that is made of the level and the swimming controls. i guess we've done it because certain players were spending too much time traversing the overworld and getting lost but i don't think that was ever really a problem for me but now the world is smaller and there's basically nowhere to actually swim but we've made a swimming game so i guess nothing fucking matters. i'm being overdramatic   at least now u can better see the npc sprites
@@ -12,7 +18,7 @@ things done recently:
 + added dialogue multiple bubbles staying on screen
 + quick turn around if hit swim backward button
 + choosing dialogue with singing joystick
-+ dded rumble to singing & harmonizing
++ added rumble to singing & harmonizing
 + main act sounds
 + worked on song for chapter 2 
 + wrote chapter 2 dialogue
