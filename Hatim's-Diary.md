@@ -1,3 +1,17 @@
+### 23/04/2025 - pope's dead 
+
+so a bunch of stuff has happened: chapter 2 is more full of stuff, there's a ripple and dark screen effect when you swim, dialogue pauses at punctuation and prints the whole thing at once (with invisible text) so there's no text wrapping, there's an intro scene, the swimmer sleeps, there's a harmony-complete animation, rumble where previously there was not, migration 1 is redone, han has been polishing and making the sex scenes of ch1 punchier, we sorta have a title (coalescent ||/• wet dream -- maybe? something like that), u can choose pre-set comments to the coralnet. i was also supposed to work on optimizing the plans this week but i feel so discouraged after the last time i've tried so i couldn't get myself to. we also have a totally new and different game description blurb thing that danny said wasn't evocative enough which i guess i agree with so i'd like to make it better. words are difficult and i also haven't revised the dialogue of the entire game at all which feels like an important but also impossible task for some reason.
+
+basically right now the game or at least what we told ourselves we'd make is complete so everything that i do is sorta polishing random stuff that catch my interest which feels kind of aimless and weird. i've been spending most of my awake time at the game center using thesis as a pre-text (tbf it is in general easier to work there than at home) but also to escape my own thoughts and i guess it's also me pre-emptively grieving the game center and my compensating for my imminent loss of it. 
+
+the other thing i realized recently is that my game is pretty much about my ex which feels shitty because he was there for such a short period of my life but i guess he's shaped a whole year & thesis of it. the game's good tho i guess so that's cool. i also think it's a little weird and uncomfortable how i've made it about that when it's a project between me and han and it keeps making me worried about whether i'm railroading it for my own purposes. but it's also about lots of other things* and everything's about everything so like whatever i guess. i do kind of find it funny though that a few weeks ago i was reflecting on [_talking to my dad_](https://hatimb00.itch.io/talking-to-my-dad) and how i feel uninterested in making purely autobiographical stuff at this point in my life because it feels kind of cringe but then this which is a beautifully wrapped yet super fucking overt whatever. 
+
+i made this cool sticker that's very inspired by michael deforge's art.
+
+![image](https://github.com/user-attachments/assets/f3e4f9b3-1d5d-4cc2-a8c8-1bdb1ad25d54)
+
+*: sex and swimming.
+
 ### 28/03/2025 - post-gdc/beginning of the end
 
 since the last update, we've made a complete skeleton of chapter 2. it just needs some (a lot) of details. we've also started work on the intro section, which i just wrote a draft dialogue for. i'm struggling a lot with designing the ex's look, even though they're barely there. it's difficult to pin down the kind of vibe that would make sense for them. i'd like them to look sexy, distant, maybe a little cruel, maybe a little robotic like the protag. 
