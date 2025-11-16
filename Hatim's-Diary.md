@@ -1,3 +1,13 @@
+### 15/11/2025 - second passes
+
+i've done a few second passes, on swimming sounds, and on dialogue. i also added a few sound effects for example when reading the important coralnet. i added flowers that pop out when u add a reply to a coralnet and made some light changes. it's difficult to get myself to do this "second pass" work sometimes (i procrastinated sound work for like a month) but once i'm doing it it's actually not terrible. i was thinking during thesis that i'd hate doing this polish work but for now it's actually alright. i saw a talk with julian from despelote, jenny from consume me, and gabe from baby steps and they all talked about how grueling that stuff is. i hope it doesn't get that bad and that we don't work on this game for 10 years.
+
+i've been thinking that i really want our game to be popular on tumblr and i really believe that it could, but so far every post i've ever made on there has flopped. but idk after hearing jenny talk i feel a new motivation about trying more (even tho her game flopped).
+
+i thought today about my friend who disappeared a few years ago, and a dream sequence i imagined for our game where the ex along with everyone else comes back to the ocean and the MC is happy to see them but it feels very normal. i realized it was similar to a dream i had about that friend and that made me think that coalescent is also sort of about him now that i think about it, the themes do sorta align.
+
+we had a meeting with pondlife where they gave us some idea about more plant optimization. i might revisit that later on.
+
 ### 12/10/2025 - plants optimization
 
 back! we started the incubator and are looking for an executive producer. we started a Games for my Computer LLC. questions are floating around about: do we want to pitch to a publisher? what are our alternatives? how much do we wanna commit to our project? our current consensus is that we're willing to spend more time on polish and try to pitch in ~4-6 months and see if we can get paid to work on this game for the following year or two. we've made a bunch of social media account but i saw a rami ismail talk today that advised not doing any marketing before reaching out to publishers, which is contradicting with past advice we've gotten. dunno. we're also talking about rebranding the game so it's not "sex" in public material but also making it obvious for our target audience.
